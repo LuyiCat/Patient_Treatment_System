@@ -1,0 +1,184 @@
+disease_id,vocabulary,code,code_title,diagnosis_scope,is_inclusion
+T2DM,ICD9CM,25000,"Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25002,"Diabetes mellitus without mention of complication, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25010,"Diabetes with ketoacidosis, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25012,"Diabetes with ketoacidosis, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25020,"Diabetes with hyperosmolarity, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25022,"Diabetes with hyperosmolarity, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25030,"Diabetes with other coma, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25032,"Diabetes with other coma, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25040,"Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25042,"Diabetes with renal manifestations, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25050,"Diabetes with ophthalmic manifestations, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25052,"Diabetes with ophthalmic manifestations, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25060,"Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25062,"Diabetes with neurological manifestations, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25070,"Diabetes with peripheral circulatory disorders, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25072,"Diabetes with peripheral circulatory disorders, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25080,"Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25082,"Diabetes with other specified manifestations, type II or unspecified type, uncontrolled",principal,True
+T2DM,ICD9CM,25090,"Diabetes with unspecified complication, type II or unspecified type, not stated as uncontrolled",principal,True
+T2DM,ICD9CM,25092,"Diabetes with unspecified complication, type II or unspecified type, uncontrolled",principal,True
+HF,ICD9CM,4280,"Congestive heart failure, unspecified",principal,True
+HF,ICD9CM,4281,Left heart failure,principal,True
+HF,ICD9CM,42820,"Systolic heart failure, unspecified",principal,True
+HF,ICD9CM,42821,Acute systolic heart failure,principal,True
+HF,ICD9CM,42822,Chronic systolic heart failure,principal,True
+HF,ICD9CM,42823,Acute on chronic systolic heart failure,principal,True
+HF,ICD9CM,42830,"Diastolic heart failure, unspecified",principal,True
+HF,ICD9CM,42831,Acute diastolic heart failure,principal,True
+HF,ICD9CM,42832,Chronic diastolic heart failure,principal,True
+HF,ICD9CM,42833,Acute on chronic diastolic heart failure,principal,True
+HF,ICD9CM,42840,"Combined systolic and diastolic heart failure, unspecified",principal,True
+HF,ICD9CM,42841,Acute combined systolic and diastolic heart failure,principal,True
+HF,ICD9CM,42842,Chronic combined systolic and diastolic heart failure,principal,True
+HF,ICD9CM,42843,Acute on chronic combined systolic and diastolic heart failure,principal,True
+HF,ICD9CM,4289,"Heart failure, unspecified",principal,True
+T2DM,ICD10CM,E11,Type 2 diabetes mellitus,principal,True
+T2DM,ICD10CM,E110,Type 2 diabetes mellitus with hyperosmolarity,principal,True
+T2DM,ICD10CM,E1100,Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC),principal,True
+T2DM,ICD10CM,E1101,Type 2 diabetes mellitus with hyperosmolarity with coma,principal,True
+T2DM,ICD10CM,E111,Type 2 diabetes mellitus with ketoacidosis,principal,True
+T2DM,ICD10CM,E1110,Type 2 diabetes mellitus with ketoacidosis without coma,principal,True
+T2DM,ICD10CM,E1111,Type 2 diabetes mellitus with ketoacidosis with coma,principal,True
+T2DM,ICD10CM,E112,Type 2 diabetes mellitus with kidney complications,principal,True
+T2DM,ICD10CM,E1121,Type 2 diabetes mellitus with diabetic nephropathy,principal,True
+T2DM,ICD10CM,E1122,Type 2 diabetes mellitus with diabetic chronic kidney disease,principal,True
+T2DM,ICD10CM,E1129,Type 2 diabetes mellitus with other diabetic kidney complication,principal,True
+T2DM,ICD10CM,E113,Type 2 diabetes mellitus with ophthalmic complications,principal,True
+T2DM,ICD10CM,E1131,Type 2 diabetes mellitus with unspecified diabetic retinopathy,principal,True
+T2DM,ICD10CM,E11311,Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema,principal,True
+T2DM,ICD10CM,E11319,Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema,principal,True
+T2DM,ICD10CM,E1132,Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy,principal,True
+T2DM,ICD10CM,E11321,Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema,principal,True
+T2DM,ICD10CM,E113211,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye",principal,True
+T2DM,ICD10CM,E113212,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye",principal,True
+T2DM,ICD10CM,E113213,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113219,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E11329,Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema,principal,True
+T2DM,ICD10CM,E113291,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye",principal,True
+T2DM,ICD10CM,E113292,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye",principal,True
+T2DM,ICD10CM,E113293,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113299,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E1133,Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy,principal,True
+T2DM,ICD10CM,E11331,Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema,principal,True
+T2DM,ICD10CM,E113311,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye",principal,True
+T2DM,ICD10CM,E113312,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye",principal,True
+T2DM,ICD10CM,E113313,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113319,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E11339,Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema,principal,True
+T2DM,ICD10CM,E113391,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye",principal,True
+T2DM,ICD10CM,E113392,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye",principal,True
+T2DM,ICD10CM,E113393,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113399,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E1134,Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy,principal,True
+T2DM,ICD10CM,E11341,Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema,principal,True
+T2DM,ICD10CM,E113411,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye",principal,True
+T2DM,ICD10CM,E113412,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye",principal,True
+T2DM,ICD10CM,E113413,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113419,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E11349,Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema,principal,True
+T2DM,ICD10CM,E113491,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye",principal,True
+T2DM,ICD10CM,E113492,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye",principal,True
+T2DM,ICD10CM,E113493,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113499,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E1135,Type 2 diabetes mellitus with proliferative diabetic retinopathy,principal,True
+T2DM,ICD10CM,E11351,Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema,principal,True
+T2DM,ICD10CM,E113511,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye",principal,True
+T2DM,ICD10CM,E113512,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye",principal,True
+T2DM,ICD10CM,E113513,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113519,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E11352,Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula,principal,True
+T2DM,ICD10CM,E113521,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye",principal,True
+T2DM,ICD10CM,E113522,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye",principal,True
+T2DM,ICD10CM,E113523,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral",principal,True
+T2DM,ICD10CM,E113529,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye",principal,True
+T2DM,ICD10CM,E11353,Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula,principal,True
+T2DM,ICD10CM,E113531,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye",principal,True
+T2DM,ICD10CM,E113532,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye",principal,True
+T2DM,ICD10CM,E113533,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral",principal,True
+T2DM,ICD10CM,E113539,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye",principal,True
+T2DM,ICD10CM,E11354,Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment,principal,True
+T2DM,ICD10CM,E113541,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye",principal,True
+T2DM,ICD10CM,E113542,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye",principal,True
+T2DM,ICD10CM,E113543,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral",principal,True
+T2DM,ICD10CM,E113549,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye",principal,True
+T2DM,ICD10CM,E11355,Type 2 diabetes mellitus with stable proliferative diabetic retinopathy,principal,True
+T2DM,ICD10CM,E113551,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, right eye",principal,True
+T2DM,ICD10CM,E113552,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, left eye",principal,True
+T2DM,ICD10CM,E113553,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral",principal,True
+T2DM,ICD10CM,E113559,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye",principal,True
+T2DM,ICD10CM,E11359,Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema,principal,True
+T2DM,ICD10CM,E113591,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye",principal,True
+T2DM,ICD10CM,E113592,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye",principal,True
+T2DM,ICD10CM,E113593,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral",principal,True
+T2DM,ICD10CM,E113599,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye",principal,True
+T2DM,ICD10CM,E1136,Type 2 diabetes mellitus with diabetic cataract,principal,True
+T2DM,ICD10CM,E1137,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment",principal,True
+T2DM,ICD10CM,E1137X1,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye",principal,True
+T2DM,ICD10CM,E1137X2,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye",principal,True
+T2DM,ICD10CM,E1137X3,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral",principal,True
+T2DM,ICD10CM,E1137X9,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye",principal,True
+T2DM,ICD10CM,E1139,Type 2 diabetes mellitus with other diabetic ophthalmic complication,principal,True
+T2DM,ICD10CM,E114,Type 2 diabetes mellitus with neurological complications,principal,True
+T2DM,ICD10CM,E1140,"Type 2 diabetes mellitus with diabetic neuropathy, unspecified",principal,True
+T2DM,ICD10CM,E1141,Type 2 diabetes mellitus with diabetic mononeuropathy,principal,True
+T2DM,ICD10CM,E1142,Type 2 diabetes mellitus with diabetic polyneuropathy,principal,True
+T2DM,ICD10CM,E1143,Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy,principal,True
+T2DM,ICD10CM,E1144,Type 2 diabetes mellitus with diabetic amyotrophy,principal,True
+T2DM,ICD10CM,E1149,Type 2 diabetes mellitus with other diabetic neurological complication,principal,True
+T2DM,ICD10CM,E115,Type 2 diabetes mellitus with circulatory complications,principal,True
+T2DM,ICD10CM,E1151,Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene,principal,True
+T2DM,ICD10CM,E1152,Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene,principal,True
+T2DM,ICD10CM,E1159,Type 2 diabetes mellitus with other circulatory complications,principal,True
+T2DM,ICD10CM,E116,Type 2 diabetes mellitus with other specified complications,principal,True
+T2DM,ICD10CM,E1161,Type 2 diabetes mellitus with diabetic arthropathy,principal,True
+T2DM,ICD10CM,E11610,Type 2 diabetes mellitus with diabetic neuropathic arthropathy,principal,True
+T2DM,ICD10CM,E11618,Type 2 diabetes mellitus with other diabetic arthropathy,principal,True
+T2DM,ICD10CM,E1162,Type 2 diabetes mellitus with skin complications,principal,True
+T2DM,ICD10CM,E11620,Type 2 diabetes mellitus with diabetic dermatitis,principal,True
+T2DM,ICD10CM,E11621,Type 2 diabetes mellitus with foot ulcer,principal,True
+T2DM,ICD10CM,E11622,Type 2 diabetes mellitus with other skin ulcer,principal,True
+T2DM,ICD10CM,E11628,Type 2 diabetes mellitus with other skin complications,principal,True
+T2DM,ICD10CM,E1163,Type 2 diabetes mellitus with oral complications,principal,True
+T2DM,ICD10CM,E11630,Type 2 diabetes mellitus with periodontal disease,principal,True
+T2DM,ICD10CM,E11638,Type 2 diabetes mellitus with other oral complications,principal,True
+T2DM,ICD10CM,E1164,Type 2 diabetes mellitus with hypoglycemia,principal,True
+T2DM,ICD10CM,E11641,Type 2 diabetes mellitus with hypoglycemia with coma,principal,True
+T2DM,ICD10CM,E11649,Type 2 diabetes mellitus with hypoglycemia without coma,principal,True
+T2DM,ICD10CM,E1165,Type 2 diabetes mellitus with hyperglycemia,principal,True
+T2DM,ICD10CM,E1169,Type 2 diabetes mellitus with other specified complication,principal,True
+T2DM,ICD10CM,E118,Type 2 diabetes mellitus with unspecified complications,principal,True
+T2DM,ICD10CM,E119,Type 2 diabetes mellitus without complications,principal,True
+HF,ICD10CM,I110,Hypertensive heart disease with heart failure,principal,True
+HF,ICD10CM,I130,"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",principal,True
+HF,ICD10CM,I132,"Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease",principal,True
+HF,ICD10CM,I50,Heart failure,principal,True
+HF,ICD10CM,I501,"Left ventricular failure, unspecified",principal,True
+HF,ICD10CM,I502,Systolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5020,Unspecified systolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5021,Acute systolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5022,Chronic systolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5023,Acute on chronic systolic (congestive) heart failure,principal,True
+HF,ICD10CM,I503,Diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5030,Unspecified diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5031,Acute diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5032,Chronic diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5033,Acute on chronic diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I504,Combined systolic (congestive) and diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5040,Unspecified combined systolic (congestive) and diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5041,Acute combined systolic (congestive) and diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5042,Chronic combined systolic (congestive) and diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I5043,Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure,principal,True
+HF,ICD10CM,I508,Other heart failure,principal,True
+HF,ICD10CM,I5081,Right heart failure,principal,True
+HF,ICD10CM,I50810,"Right heart failure, unspecified",principal,True
+HF,ICD10CM,I50811,Acute right heart failure,principal,True
+HF,ICD10CM,I50812,Chronic right heart failure,principal,True
+HF,ICD10CM,I50813,Acute on chronic right heart failure,principal,True
+HF,ICD10CM,I50814,Right heart failure due to left heart failure,principal,True
+HF,ICD10CM,I5082,Biventricular heart failure,principal,True
+HF,ICD10CM,I5083,High output heart failure,principal,True
+HF,ICD10CM,I5084,End stage heart failure,principal,True
+HF,ICD10CM,I5089,Other heart failure,principal,True
+HF,ICD10CM,I509,"Heart failure, unspecified",principal,True

@@ -1,0 +1,166 @@
+icd_code,icd_version,long_title
+0040,9,Procedure on single vessel
+0041,9,Procedure on two vessels
+0045,9,Insertion of one vascular stent
+0093,9,Transplant from cadaver
+027035Z,10,"Dilation of Coronary Artery, One Artery with Two Drug-eluting Intraluminal Devices, Percutaneous Approach"
+02H633Z,10,"Insertion of Infusion Device into Right Atrium, Percutaneous Approach"
+02HA0QZ,10,"Insertion of Implantable Heart Assist System into Heart, Open Approach"
+02HA3RJ,10,"Insertion of Short-term External Heart Assist System into Heart, Intraoperative, Percutaneous Approach"
+02HP32Z,10,"Insertion of Monitoring Device into Pulmonary Trunk, Percutaneous Approach"
+02HQ32Z,10,"Insertion of Monitoring Device into Right Pulmonary Artery, Percutaneous Approach"
+02HV33Z,10,"Insertion of Infusion Device into Superior Vena Cava, Percutaneous Approach"
+02PA3MZ,10,"Removal of Cardiac Lead from Heart, Percutaneous Approach"
+02PYX3Z,10,"Removal of Infusion Device from Great Vessel, External Approach"
+02UG3JZ,10,"Supplement Mitral Valve with Synthetic Substitute, Percutaneous Approach"
+02UJ0JZ,10,"Supplement Tricuspid Valve with Synthetic Substitute, Open Approach"
+03783ZZ,10,"Dilation of Left Brachial Artery, Percutaneous Approach"
+041K09L,10,"Bypass Right Femoral Artery to Popliteal Artery with Autologous Venous Tissue, Open Approach"
+041R3JS,10,"Bypass Right Posterior Tibial Artery to Lower Extremity Vein with Synthetic Substitute, Percutaneous Approach"
+047C34Z,10,"Dilation of Right Common Iliac Artery with Drug-eluting Intraluminal Device, Percutaneous Approach"
+047C3ZZ,10,"Dilation of Right Common Iliac Artery, Percutaneous Approach"
+047H3ZZ,10,"Dilation of Right External Iliac Artery, Percutaneous Approach"
+047J3ZZ,10,"Dilation of Left External Iliac Artery, Percutaneous Approach"
+047K3EZ,10,"Dilation of Right Femoral Artery with Two Intraluminal Devices, Percutaneous Approach"
+047M3ZZ,10,"Dilation of Right Popliteal Artery, Percutaneous Approach"
+047N3DZ,10,"Dilation of Left Popliteal Artery with Intraluminal Device, Percutaneous Approach"
+047P3ZZ,10,"Dilation of Right Anterior Tibial Artery, Percutaneous Approach"
+047Q3ZZ,10,"Dilation of Left Anterior Tibial Artery, Percutaneous Approach"
+047R3ZZ,10,"Dilation of Right Posterior Tibial Artery, Percutaneous Approach"
+047S3ZZ,10,"Dilation of Left Posterior Tibial Artery, Percutaneous Approach"
+047T3ZZ,10,"Dilation of Right Peroneal Artery, Percutaneous Approach"
+047U3ZZ,10,"Dilation of Left Peroneal Artery, Percutaneous Approach"
+04CP3ZZ,10,"Extirpation of Matter from Right Anterior Tibial Artery, Percutaneous Approach"
+04UK3JZ,10,"Supplement Right Femoral Artery with Synthetic Substitute, Percutaneous Approach"
+05793D1,10,"Dilation of Right Brachial Vein with Intraluminal Device, using Drug-Coated Balloon, Percutaneous Approach"
+057C3ZZ,10,"Dilation of Left Basilic Vein, Percutaneous Approach"
+05C93ZZ,10,"Extirpation of Matter from Right Brachial Vein, Percutaneous Approach"
+05HY33Z,10,"Insertion of Infusion Device into Upper Vein, Percutaneous Approach"
+0BBC4ZX,10,"Excision of Right Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic"
+0BBD4ZX,10,"Excision of Right Middle Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic"
+0BBF4ZX,10,"Excision of Right Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic"
+0BCN4ZZ,10,"Extirpation of Matter from Right Pleura, Percutaneous Endoscopic Approach"
+0BH17EZ,10,"Insertion of Endotracheal Airway into Trachea, Via Natural or Artificial Opening"
+0CDWXZ1,10,"Extraction of Upper Tooth, Multiple, External Approach"
+0CDXXZ1,10,"Extraction of Lower Tooth, Multiple, External Approach"
+0DBF8ZX,10,"Excision of Right Large Intestine, Via Natural or Artificial Opening Endoscopic, Diagnostic"
+0DJ08ZZ,10,"Inspection of Upper Intestinal Tract, Via Natural or Artificial Opening Endoscopic"
+0DJD8ZZ,10,"Inspection of Lower Intestinal Tract, Via Natural or Artificial Opening Endoscopic"
+0F798DZ,10,"Dilation of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic"
+0F7D8DZ,10,"Dilation of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic"
+0FD98ZX,10,"Extraction of Common Bile Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic"
+0HBHXZZ,10,"Excision of Right Upper Leg Skin, External Approach"
+0HRKX74,10,"Replacement of Right Lower Leg Skin with Autologous Tissue Substitute, Partial Thickness, External Approach"
+0JBN0ZZ,10,"Excision of Right Lower Leg Subcutaneous Tissue and Fascia, Open Approach"
+0JBQ0ZZ,10,"Excision of Right Foot Subcutaneous Tissue and Fascia, Open Approach"
+0JBR0ZZ,10,"Excision of Left Foot Subcutaneous Tissue and Fascia, Open Approach"
+0JDN0ZZ,10,"Extraction of Right Lower Leg Subcutaneous Tissue and Fascia, Open Approach"
+0JH608Z,10,"Insertion of Defibrillator Generator into Chest Subcutaneous Tissue and Fascia, Open Approach"
+0JH60PZ,10,"Insertion of Cardiac Rhythm Related Device into Chest Subcutaneous Tissue and Fascia, Open Approach"
+0JPT0PZ,10,"Removal of Cardiac Rhythm Related Device from Trunk Subcutaneous Tissue and Fascia, Open Approach"
+0QBM0ZX,10,"Excision of Left Tarsal, Open Approach, Diagnostic"
+0QBM0ZZ,10,"Excision of Left Tarsal, Open Approach"
+0QBN0ZZ,10,"Excision of Right Metatarsal, Open Approach"
+0T9B80Z,10,"Drainage of Bladder with Drainage Device, Via Natural or Artificial Opening Endoscopic"
+0TY00Z0,10,"Transplantation of Right Kidney, Allogeneic, Open Approach"
+0W3P8ZZ,10,"Control Bleeding in Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic"
+0W3Q8ZZ,10,"Control Bleeding in Respiratory Tract, Via Natural or Artificial Opening Endoscopic"
+0W9B3ZZ,10,"Drainage of Left Pleural Cavity, Percutaneous Approach"
+0W9G3ZX,10,"Drainage of Peritoneal Cavity, Percutaneous Approach, Diagnostic"
+0W9G3ZZ,10,"Drainage of Peritoneal Cavity, Percutaneous Approach"
+0Y6H0Z1,10,"Detachment at Right Lower Leg, High, Open Approach"
+0Y6H0Z2,10,"Detachment at Right Lower Leg, Mid, Open Approach"
+0Y6J0Z2,10,"Detachment at Left Lower Leg, Mid, Open Approach"
+0Y6J0Z3,10,"Detachment at Left Lower Leg, Low, Open Approach"
+0Y6M0ZF,10,"Detachment at Right Foot, Partial 5th Ray, Open Approach"
+0Y6N0Z9,10,"Detachment at Left Foot, Partial 1st Ray, Open Approach"
+0Y6N0ZB,10,"Detachment at Left Foot, Partial 2nd Ray, Open Approach"
+0Y6N0ZC,10,"Detachment at Left Foot, Partial 3rd Ray, Open Approach"
+0Y6N0ZD,10,"Detachment at Left Foot, Partial 4th Ray, Open Approach"
+0Y6N0ZF,10,"Detachment at Left Foot, Partial 5th Ray, Open Approach"
+0Y6Q0Z0,10,"Detachment at Left 1st Toe, Complete, Open Approach"
+0Y6S0Z0,10,"Detachment at Left 2nd Toe, Complete, Open Approach"
+0Y6T0Z0,10,"Detachment at Right 3rd Toe, Complete, Open Approach"
+0Y6U0Z0,10,"Detachment at Left 3rd Toe, Complete, Open Approach"
+0Y6W0Z0,10,"Detachment at Left 4th Toe, Complete, Open Approach"
+3404,9,Insertion of intercostal catheter for drainage
+3491,9,Thoracentesis
+3596,9,Percutaneous balloon valvuloplasty
+3721,9,Right heart cardiac catheterization
+3722,9,Left heart cardiac catheterization
+3723,9,Combined right and left heart cardiac catheterization
+3725,9,Biopsy of heart
+3770,9,"Initial insertion of lead [electrode], not otherwise specified"
+3781,9,"Initial insertion of single-chamber device, not specified as rate responsive"
+3893,9,"Venous catheterization, not elsewhere classified"
+3895,9,Venous catheterization for renal dialysis
+3897,9,Central venous catheter placement with guidance
+3899,9,Other puncture of vein
+3929,9,Other (peripheral) vascular shunt or bypass
+3932,9,Suture of vein
+3950,9,Angioplasty of other non-coronary vessel(s)
+3990,9,Insertion of non-drug-eluting peripheral (non-coronary) vessel stent(s)
+3995,9,Hemodialysis
+3E0G76Z,10,"Introduction of Nutritional Substance into Upper GI, Via Natural or Artificial Opening"
+3E0G8GC,10,"Introduction of Other Therapeutic Substance into Upper GI, Via Natural or Artificial Opening Endoscopic"
+4A023N6,10,"Measurement of Cardiac Sampling and Pressure, Right Heart, Percutaneous Approach"
+4A023N7,10,"Measurement of Cardiac Sampling and Pressure, Left Heart, Percutaneous Approach"
+4A023N8,10,"Measurement of Cardiac Sampling and Pressure, Bilateral, Percutaneous Approach"
+4A1239Z,10,"Monitoring of Cardiac Output, Percutaneous Approach"
+4A133B3,10,"Monitoring of Arterial Pressure, Pulmonary, Percutaneous Approach"
+5491,9,Percutaneous abdominal drainage
+5523,9,Closed [percutaneous] [needle] biopsy of kidney
+5569,9,Other kidney transplantation
+5A02210,10,"Assistance with Cardiac Output using Balloon Pump, Continuous"
+5A02216,10,"Assistance with Cardiac Output using Other Pump, Continuous"
+5A0221D,10,"Assistance with Cardiac Output using Impeller Pump, Continuous"
+5A12012,10,"Performance of Cardiac Output, Single, Manual"
+5A1221Z,10,"Performance of Cardiac Output, Continuous"
+5A1935Z,10,"Respiratory Ventilation, Less than 24 Consecutive Hours"
+5A1945Z,10,"Respiratory Ventilation, 24-96 Consecutive Hours"
+5A1D70Z,10,"Performance of Urinary Filtration, Intermittent, Less than 6 Hours Per Day"
+5A2204Z,10,"Restoration of Cardiac Rhythm, Single"
+7749,9,"Biopsy of bone, other bones"
+7768,9,"Local excision of lesion or tissue of bone, tarsals and metatarsals"
+7788,9,"Other partial ostectomy, tarsals and metatarsals"
+7789,9,"Other partial ostectomy, other bones"
+7869,9,"Removal of implanted devices from bone, other bones"
+8112,9,Triple arthrodesis
+8344,9,Other fasciectomy
+8401,9,Amputation and disarticulation of finger
+8411,9,Amputation of toe
+8412,9,Amputation through foot
+8413,9,Disarticulation of ankle
+8415,9,Other amputation below knee
+843,9,Revision of amputation stump
+8604,9,Other incision with drainage of skin and subcutaneous tissue
+8622,9,"Excisional debridement of wound, infection, or burn"
+8673,9,Attachment of pedicle or flap graft to hand
+8744,9,"Routine chest x-ray, so described"
+8842,9,Aortography
+8847,9,Arteriography of other intra-abdominal arteries
+8848,9,Arteriography of femoral and other lower extremity arteries
+8849,9,Arteriography of other specified sites
+8856,9,Coronary arteriography using two catheters
+8872,9,Diagnostic ultrasound of heart
+8938,9,Other nonoperative respiratory measurements
+8952,9,Electrocardiogram
+8964,9,Pulmonary artery wedge monitoring
+9301,9,Functional evaluation
+9604,9,Insertion of endotracheal tube
+966,9,Enteral infusion of concentrated nutritional substances
+9671,9,Continuous invasive mechanical ventilation for less than 96 consecutive hours
+9914,9,Injection or infusion of immunoglobulin
+9919,9,Injection of anticoagulant
+9920,9,Injection or infusion of platelet inhibitor
+B2111ZZ,10,Fluoroscopy of Multiple Coronary Arteries using Low Osmolar Contrast
+B211YZZ,10,Fluoroscopy of Multiple Coronary Arteries using Other Contrast
+B410YZZ,10,Fluoroscopy of Abdominal Aorta using Other Contrast
+B41F1ZZ,10,Fluoroscopy of Right Lower Extremity Arteries using Low Osmolar Contrast
+B41FYZZ,10,Fluoroscopy of Right Lower Extremity Arteries using Other Contrast
+B41FZZZ,10,Fluoroscopy of Right Lower Extremity Arteries
+B41GYZZ,10,Fluoroscopy of Left Lower Extremity Arteries using Other Contrast
+B41GZZZ,10,Fluoroscopy of Left Lower Extremity Arteries
+B51MYZZ,10,Fluoroscopy of Right Upper Extremity Veins using Other Contrast
+BF13YZZ,10,Fluoroscopy of Gallbladder and Bile Ducts using Other Contrast
+X2C0361,10,"Extirpation of Matter from Coronary Artery, One Artery using Orbital Atherectomy Technology, Percutaneous Approach, New Technology Group 1"

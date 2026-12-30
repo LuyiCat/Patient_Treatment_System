@@ -1,0 +1,21 @@
+file,rows,columns,source_dataset,source_table
+admissions.csv,149,16,MIMIC-IV 3.1,admissions
+cohort_patients.csv,40,12,derived,derived
+d_icd_diagnoses.csv,761,3,MIMIC-IV 3.1,d_icd_diagnoses
+d_icd_procedures.csv,165,3,MIMIC-IV 3.1,d_icd_procedures
+d_labitems.csv,1650,4,MIMIC-IV 3.1,d_labitems
+diagnoses_icd.csv,2464,5,MIMIC-IV 3.1,diagnoses_icd
+discharge.csv,134,8,MIMIC-IV-Note 2.2,discharge
+disease_codes.csv,183,6,derived,derived
+emar.csv,21268,12,MIMIC-IV 3.1,emar
+emar_detail.csv,44401,33,MIMIC-IV 3.1,emar_detail
+labevents.csv,33918,16,MIMIC-IV 3.1,labevents
+microbiologyevents.csv,570,25,MIMIC-IV 3.1,microbiologyevents
+patients.csv,40,6,MIMIC-IV 3.1,patients
+pharmacy.csv,7254,27,MIMIC-IV 3.1,pharmacy
+prescriptions.csv,8036,21,MIMIC-IV 3.1,prescriptions
+procedures_icd.csv,246,6,MIMIC-IV 3.1,procedures_icd
+radiology.csv,358,8,MIMIC-IV-Note 2.2,radiology
+services.csv,165,5,MIMIC-IV 3.1,services
+summary.csv,2,5,derived,derived
+target_admissions.csv,149,5,MIMIC-IV 3.1,target_admissions

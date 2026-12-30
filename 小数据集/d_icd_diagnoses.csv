@@ -1,0 +1,762 @@
+icd_code,icd_version,long_title
+00845,9,Intestinal infection due to Clostridium difficile
+0329,9,"Diphtheria, unspecified"
+04104,9,"Streptococcus infection in conditions classified elsewhere and of unspecified site, streptococcus, group D [Enterococcus]"
+04111,9,Methicillin susceptible Staphylococcus aureus in conditions classified elsewhere and of unspecified site
+04112,9,Methicillin resistant Staphylococcus aureus in conditions classified elsewhere and of unspecified site
+0413,9,Friedländer's bacillus infection in conditions classified elsewhere and of unspecified site
+0417,9,Pseudomonas infection in conditions classified elsewhere and of unspecified site
+04185,9,"Other specified bacterial infections in conditions classified elsewhere and of unspecified site, other gram-negative organisms"
+07054,9,Chronic hepatitis C without mention of hepatic coma
+07070,9,Unspecified viral hepatitis C without hepatic coma
+1120,9,Candidiasis of mouth
+2410,9,Nontoxic uninodular goiter
+2449,9,Unspecified acquired hypothyroidism
+25000,9,"Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled"
+25001,9,"Diabetes mellitus without mention of complication, type I [juvenile type], not stated as uncontrolled"
+25002,9,"Diabetes mellitus without mention of complication, type II or unspecified type, uncontrolled"
+25010,9,"Diabetes with ketoacidosis, type II or unspecified type, not stated as uncontrolled"
+25012,9,"Diabetes with ketoacidosis, type II or unspecified type, uncontrolled"
+25040,9,"Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled"
+25041,9,"Diabetes with renal manifestations, type I [juvenile type], not stated as uncontrolled"
+25042,9,"Diabetes with renal manifestations, type II or unspecified type, uncontrolled"
+25050,9,"Diabetes with ophthalmic manifestations, type II or unspecified type, not stated as uncontrolled"
+25060,9,"Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled"
+25061,9,"Diabetes with neurological manifestations, type I [juvenile type], not stated as uncontrolled"
+25062,9,"Diabetes with neurological manifestations, type II or unspecified type, uncontrolled"
+25070,9,"Diabetes with peripheral circulatory disorders, type II or unspecified type, not stated as uncontrolled"
+25080,9,"Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled"
+2662,9,Other B-complex deficiencies
+2720,9,Pure hypercholesterolemia
+2724,9,Other and unspecified hyperlipidemia
+27401,9,Acute gouty arthropathy
+2749,9,"Gout, unspecified"
+2760,9,Hyperosmolality and/or hypernatremia
+2761,9,Hyposmolality and/or hyponatremia
+2762,9,Acidosis
+27651,9,Dehydration
+27652,9,Hypovolemia
+27669,9,Other fluid overload
+2767,9,Hyperpotassemia
+2768,9,Hypopotassemia
+27800,9,"Obesity, unspecified"
+27801,9,Morbid obesity
+27802,9,Overweight
+2800,9,Iron deficiency anemia secondary to blood loss (chronic)
+2809,9,"Iron deficiency anemia, unspecified"
+2819,9,Unspecified deficiency anemia
+2851,9,Acute posthemorrhagic anemia
+28521,9,Anemia in chronic kidney disease
+28529,9,Anemia of other chronic disease
+2859,9,"Anemia, unspecified"
+2869,9,Other and unspecified coagulation defects
+2875,9,"Thrombocytopenia, unspecified"
+28850,9,"Leukocytopenia, unspecified"
+28860,9,"Leukocytosis, unspecified"
+28861,9,Lymphocytosis (symptomatic)
+28984,9,Heparin-induced thrombocytopenia (HIT)
+29181,9,Alcohol withdrawal
+29420,9,"Dementia, unspecified, without behavioral disturbance"
+2948,9,Other persistent mental disorders due to conditions classified elsewhere
+30000,9,"Anxiety state, unspecified"
+30300,9,"Acute alcoholic intoxication in alcoholism, unspecified"
+30391,9,"Other and unspecified alcohol dependence, continuous"
+30393,9,"Other and unspecified alcohol dependence, in remission"
+30501,9,"Alcohol abuse, continuous"
+30503,9,"Alcohol abuse, in remission"
+3051,9,Tobacco use disorder
+311,9,"Depressive disorder, not elsewhere classified"
+32723,9,Obstructive sleep apnea (adult)(pediatric)
+33394,9,Restless legs syndrome (RLS)
+33818,9,Other acute postoperative pain
+33829,9,Other chronic pain
+3572,9,Polyneuropathy in diabetes
+36201,9,Background diabetic retinopathy
+3659,9,Unspecified glaucoma
+3694,9,"Legal blindness, as defined in U.S.A."
+37149,9,Other corneal degenerations
+3970,9,Diseases of tricuspid valve
+4010,9,Malignant essential hypertension
+4019,9,Unspecified essential hypertension
+40310,9,"Hypertensive chronic kidney disease, benign, with chronic kidney disease stage I through stage IV, or unspecified"
+40390,9,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified"
+40391,9,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage V or end stage renal disease"
+41012,9,"Acute myocardial infarction of other anterior wall, subsequent episode of care"
+412,9,Old myocardial infarction
+41400,9,"Coronary atherosclerosis of unspecified type of vessel, native or graft"
+41401,9,Coronary atherosclerosis of native coronary artery
+4148,9,Other specified forms of chronic ischemic heart disease
+4160,9,Primary pulmonary hypertension
+4168,9,Other chronic pulmonary heart diseases
+4169,9,"Chronic pulmonary heart disease, unspecified"
+4240,9,Mitral valve disorders
+4241,9,Aortic valve disorders
+4254,9,Other primary cardiomyopathies
+4263,9,Other left bundle branch block
+42731,9,Atrial fibrillation
+42732,9,Atrial flutter
+4280,9,"Congestive heart failure, unspecified"
+42820,9,"Systolic heart failure, unspecified"
+42822,9,Chronic systolic heart failure
+42823,9,Acute on chronic systolic heart failure
+42832,9,Chronic diastolic heart failure
+42833,9,Acute on chronic diastolic heart failure
+4293,9,Cardiomegaly
+43811,9,"Late effects of cerebrovascular disease, aphasia"
+43813,9,"Late effects of cerebrovascular disease, dysarthria"
+43820,9,"Late effects of cerebrovascular disease, hemiplegia affecting unspecified side"
+4387,9,"Late effects of cerebrovascular disease, disturbances of vision"
+43882,9,"Other late effects of cerebrovascular disease, dysphagia"
+43883,9,"Other late effects of cerebrovascular disease, facial weakness"
+43889,9,Other late effects of cerebrovascular disease
+44020,9,"Atherosclerosis of native arteries of the extremities, unspecified"
+44024,9,Atherosclerosis of native arteries of the extremities with gangrene
+4404,9,Chronic total occlusion of artery of the extremities
+44381,9,Peripheral angiopathy in diseases classified elsewhere
+4439,9,"Peripheral vascular disease, unspecified"
+4471,9,Stricture of artery
+4541,9,Varicose veins of lower extremities with inflammation
+4542,9,Varicose veins of lower extremities with ulcer and inflammation
+4558,9,Unspecified hemorrhoids with other complication
+4580,9,Orthostatic hypotension
+4589,9,"Hypotension, unspecified"
+4590,9,"Hemorrhage, unspecified"
+45981,9,"Venous (peripheral) insufficiency, unspecified"
+45989,9,Other specified disorders of circulatory system
+486,9,"Pneumonia, organism unspecified"
+496,9,"Chronic airway obstruction, not elsewhere classified"
+5119,9,Unspecified pleural effusion
+5180,9,Pulmonary collapse
+51881,9,Acute respiratory failure
+51889,9,"Other diseases of lung, not elsewhere classified"
+53010,9,"Esophagitis, unspecified"
+53019,9,Other esophagitis
+53081,9,Esophageal reflux
+53550,9,"Unspecified gastritis and gastroduodenitis, without mention of hemorrhage"
+56089,9,Other specified intestinal obstruction
+56210,9,Diverticulosis of colon (without mention of hemorrhage)
+56400,9,"Constipation, unspecified"
+5730,9,Chronic passive congestion of liver
+58089,9,Acute glomerulonephritis with other specified pathological lesion in kidney
+58381,9,"Nephritis and nephropathy, not specified as acute or chronic, in diseases classified elsewhere"
+5845,9,Acute kidney failure with lesion of tubular necrosis
+5849,9,"Acute kidney failure, unspecified"
+5853,9,"Chronic kidney disease, Stage III (moderate)"
+5854,9,"Chronic kidney disease, Stage IV (severe)"
+5856,9,End stage renal disease
+5859,9,"Chronic kidney disease, unspecified"
+59654,9,Neurogenic bladder NOS
+5990,9,"Urinary tract infection, site not specified"
+60000,9,Hypertrophy (benign) of prostate without urinary obstruction and other lower urinary tract symptom (LUTS)
+60001,9,Hypertrophy (benign) of prostate with urinary obstruction and other lower urinary tract symptoms (LUTS)
+68110,9,"Cellulitis and abscess of toe, unspecified"
+6826,9,"Cellulitis and abscess of leg, except foot"
+6827,9,"Cellulitis and abscess of foot, except toes"
+70703,9,"Pressure ulcer, lower back"
+70712,9,Ulcer of calf
+70714,9,Ulcer of heel and midfoot
+70715,9,Ulcer of other part of foot
+70723,9,"Pressure ulcer, stage III"
+7078,9,Chronic ulcer of other specified sites
+7079,9,Chronic ulcer of unspecified site
+7135,9,Arthropathy associated with neurological disorders
+71590,9,"Osteoarthrosis, unspecified whether generalized or localized, site unspecified"
+71690,9,"Arthropathy, unspecified, site unspecified"
+71945,9,"Pain in joint, pelvic region and thigh"
+7210,9,Cervical spondylosis without myelopathy
+7212,9,Thoracic spondylosis without myelopathy
+7242,9,Lumbago
+725,9,Polymyalgia rheumatica
+7291,9,"Myalgia and myositis, unspecified"
+72989,9,Other musculoskeletal symptoms referable to limbs
+73007,9,"Acute osteomyelitis, ankle and foot"
+73017,9,"Chronic osteomyelitis, ankle and foot"
+73024,9,"Unspecified osteomyelitis, hand"
+73027,9,"Unspecified osteomyelitis, ankle and foot"
+7318,9,Other bone involvement in diseases classified elsewhere
+73300,9,"Osteoporosis, unspecified"
+73342,9,Aseptic necrosis of head and neck of femur
+73349,9,"Aseptic necrosis of bone, other"
+7384,9,Acquired spondylolisthesis
+78009,9,Other alteration of consciousness
+78052,9,"Insomnia, unspecified"
+7808,9,Generalized hyperhidrosis
+7823,9,Edema
+78451,9,Dysarthria
+7850,9,"Tachycardia, unspecified"
+7851,9,Palpitations
+7854,9,Gangrene
+7856,9,Enlargement of lymph nodes
+78630,9,"Hemoptysis, unspecified"
+78650,9,"Chest pain, unspecified"
+78652,9,Painful respiration
+78659,9,Other chest pain
+78720,9,"Dysphagia, unspecified"
+78820,9,"Retention of urine, unspecified"
+78829,9,Other specified retention of urine
+78959,9,Other ascites
+7907,9,Bacteremia
+79092,9,Abnormal coagulation profile
+7933,9,Nonspecific (abnormal) findings on radiological and other examination of biliary tract
+79431,9,Nonspecific abnormal electrocardiogram [ECG] [EKG]
+79902,9,Hypoxemia
+7994,9,Cachexia
+8250,9,"Fracture of calcaneus, closed"
+9198,9,"Other and unspecified superficial injury of other, multiple, and unspecified sites, without mention of infection"
+95901,9,"Head injury, unspecified"
+9778,9,Poisoning by other specified drugs and medicinal substances
+99649,9,"Other mechanical complication of other internal orthopedic device, implant, and graft"
+99662,9,"Infection and inflammatory reaction due to other vascular device, implant, and graft"
+99681,9,Complications of transplanted kidney
+9974,9,"Digestive system complications, not elsewhere classified"
+99762,9,Infection (chronic) of amputation stump
+99812,9,Hematoma complicating a procedure
+A084,10,"Viral intestinal infection, unspecified"
+A408,10,Other streptococcal sepsis
+B182,10,Chronic viral hepatitis C
+B1910,10,Unspecified viral hepatitis B without hepatic coma
+B1920,10,Unspecified viral hepatitis C without hepatic coma
+B20,10,Human immunodeficiency virus [HIV] disease
+B488,10,Other specified mycoses
+B952,10,Enterococcus as the cause of diseases classified elsewhere
+B957,10,Other staphylococcus as the cause of diseases classified elsewhere
+B961,10,Klebsiella pneumoniae [K. pneumoniae] as the cause of diseases classified elsewhere
+B9620,10,Unspecified Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+B9629,10,Other Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+B965,10,Pseudomonas (aeruginosa) (mallei) (pseudomallei) as the cause of diseases classified elsewhere
+B9689,10,Other specified bacterial agents as the cause of diseases classified elsewhere
+C4442,10,Squamous cell carcinoma of skin of scalp and neck
+C7A090,10,Malignant carcinoid tumor of the bronchus and lung
+C7A8,10,Other malignant neuroendocrine tumors
+C7B01,10,Secondary carcinoid tumors of distant lymph nodes
+C7B02,10,Secondary carcinoid tumors of liver
+C7B03,10,Secondary carcinoid tumors of bone
+C7B09,10,Secondary carcinoid tumors of other sites
+C7B8,10,Other secondary neuroendocrine tumors
+C9110,10,Chronic lymphocytic leukemia of B-cell type not having achieved remission
+D1803,10,Hemangioma of intra-abdominal structures
+D320,10,Benign neoplasm of cerebral meninges
+D469,10,"Myelodysplastic syndrome, unspecified"
+D473,10,Essential (hemorrhagic) thrombocythemia
+D500,10,Iron deficiency anemia secondary to blood loss (chronic)
+D509,10,"Iron deficiency anemia, unspecified"
+D539,10,"Nutritional anemia, unspecified"
+D61818,10,Other pancytopenia
+D62,10,Acute posthemorrhagic anemia
+D630,10,Anemia in neoplastic disease
+D631,10,Anemia in chronic kidney disease
+D638,10,Anemia in other chronic diseases classified elsewhere
+D649,10,"Anemia, unspecified"
+D6832,10,Hemorrhagic disorder due to extrinsic circulating anticoagulants
+D689,10,"Coagulation defect, unspecified"
+D693,10,Immune thrombocytopenic purpura
+D6959,10,Other secondary thrombocytopenia
+D696,10,"Thrombocytopenia, unspecified"
+D702,10,Other drug-induced agranulocytosis
+D72829,10,"Elevated white blood cell count, unspecified"
+E02,10,Subclinical iodine-deficiency hypothyroidism
+E039,10,"Hypothyroidism, unspecified"
+E0580,10,Other thyrotoxicosis without thyrotoxic crisis or storm
+E0590,10,"Thyrotoxicosis, unspecified without thyrotoxic crisis or storm"
+E1121,10,Type 2 diabetes mellitus with diabetic nephropathy
+E1122,10,Type 2 diabetes mellitus with diabetic chronic kidney disease
+E11319,10,Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+E1140,10,"Type 2 diabetes mellitus with diabetic neuropathy, unspecified"
+E1142,10,Type 2 diabetes mellitus with diabetic polyneuropathy
+E1143,10,Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy
+E1151,10,Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+E1152,10,Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+E11610,10,Type 2 diabetes mellitus with diabetic neuropathic arthropathy
+E11621,10,Type 2 diabetes mellitus with foot ulcer
+E11622,10,Type 2 diabetes mellitus with other skin ulcer
+E11628,10,Type 2 diabetes mellitus with other skin complications
+E11649,10,Type 2 diabetes mellitus with hypoglycemia without coma
+E1165,10,Type 2 diabetes mellitus with hyperglycemia
+E1169,10,Type 2 diabetes mellitus with other specified complication
+E119,10,Type 2 diabetes mellitus without complications
+E162,10,"Hypoglycemia, unspecified"
+E213,10,"Hyperparathyroidism, unspecified"
+E222,10,Syndrome of inappropriate secretion of antidiuretic hormone
+E2740,10,Unspecified adrenocortical insufficiency
+E2749,10,Other adrenocortical insufficiency
+E291,10,Testicular hypofunction
+E43,10,Unspecified severe protein-calorie malnutrition
+E440,10,Moderate protein-calorie malnutrition
+E538,10,Deficiency of other specified B group vitamins
+E559,10,"Vitamin D deficiency, unspecified"
+E611,10,Iron deficiency
+E6601,10,Morbid (severe) obesity due to excess calories
+E669,10,"Obesity, unspecified"
+E780,10,Pure hypercholesterolemia
+E7800,10,"Pure hypercholesterolemia, unspecified"
+E781,10,Pure hyperglyceridemia
+E785,10,"Hyperlipidemia, unspecified"
+E8319,10,Other disorders of iron metabolism
+E8339,10,Other disorders of phosphorus metabolism
+E8342,10,Hypomagnesemia
+E8351,10,Hypocalcemia
+E8352,10,Hypercalcemia
+E8359,10,Other disorders of calcium metabolism
+E8493,9,Accidents occurring in industrial places and premises
+E8497,9,Accidents occurring in residential institution
+E8498,9,Accidents occurring in other specified places
+E8588,9,Accidental poisoning by other specified drugs
+E860,10,Dehydration
+E861,10,Hypovolemia
+E869,10,"Volume depletion, unspecified"
+E870,10,Hyperosmolality and hypernatremia
+E871,10,Hypo-osmolality and hyponatremia
+E872,10,Acidosis
+E873,10,Alkalosis
+E874,10,Mixed disorder of acid-base balance
+E875,10,Hyperkalemia
+E876,10,Hypokalemia
+E8770,10,"Fluid overload, unspecified"
+E8780,9,"Surgical operation with transplant of whole organ causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation"
+E8782,9,"Surgical operation with anastomosis, bypass, or graft, with natural or artificial tissues used as implant causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation"
+E8786,9,"Removal of other organ (partial) (total) causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation"
+E8788,9,"Other specified surgical operations and procedures causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation"
+E8798,9,"Other specified procedures as the cause of abnormal reaction of patient, or of later complication, without mention of misadventure at time of procedure"
+E8809,10,"Other disorders of plasma-protein metabolism, not elsewhere classified"
+E8888,9,Other fall
+E8889,9,Unspecified fall
+E9288,9,Other accidents
+E9320,9,Adrenal cortical steroids causing adverse effects in therapeutic use
+E9429,9,Other and unspecified agents primarily affecting the cardiovascular system causing adverse effects in therapeutic use
+E9444,9,Other diuretics causing adverse effects in therapeutic use
+E9478,9,Other drugs and medicinal substances causing adverse effects in therapeutic use
+F0280,10,"Dementia in other diseases classified elsewhere, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F0390,10,"Unspecified dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety"
+F05,10,Delirium due to known physiological condition
+F0781,10,Postconcussional syndrome
+F1010,10,"Alcohol abuse, uncomplicated"
+F1011,10,"Alcohol abuse, in remission"
+F1021,10,"Alcohol dependence, in remission"
+F1110,10,"Opioid abuse, uncomplicated"
+F1111,10,"Opioid abuse, in remission"
+F1120,10,"Opioid dependence, uncomplicated"
+F1410,10,"Cocaine abuse, uncomplicated"
+F1490,10,"Cocaine use, unspecified, uncomplicated"
+F17200,10,"Nicotine dependence, unspecified, uncomplicated"
+F17210,10,"Nicotine dependence, cigarettes, uncomplicated"
+F329,10,"Major depressive disorder, single episode, unspecified"
+F39,10,Unspecified mood [affective] disorder
+F419,10,"Anxiety disorder, unspecified"
+G252,10,Other specified forms of tremor
+G3183,10,Neurocognitive disorder with Lewy bodies
+G44309,10,"Post-traumatic headache, unspecified, not intractable"
+G4700,10,"Insomnia, unspecified"
+G4733,10,Obstructive sleep apnea (adult) (pediatric)
+G629,10,"Polyneuropathy, unspecified"
+G8929,10,Other chronic pain
+G92,10,Toxic encephalopathy
+G9340,10,"Encephalopathy, unspecified"
+G9341,10,Metabolic encephalopathy
+G936,10,Cerebral edema
+H35033,10,"Hypertensive retinopathy, bilateral"
+H409,10,Unspecified glaucoma
+H43819,10,"Vitreous degeneration, unspecified eye"
+H5340,10,Unspecified visual field defects
+H5462,10,"Unqualified visual loss, left eye, normal vision right eye"
+I071,10,Rheumatic tricuspid insufficiency
+I080,10,Rheumatic disorders of both mitral and aortic valves
+I081,10,Rheumatic disorders of both mitral and tricuspid valves
+I083,10,"Combined rheumatic disorders of mitral, aortic and tricuspid valves"
+I10,10,Essential (primary) hypertension
+I110,10,Hypertensive heart disease with heart failure
+I120,10,Hypertensive chronic kidney disease with stage 5 chronic kidney disease or end stage renal disease
+I129,10,"Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease"
+I130,10,"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease"
+I1310,10,"Hypertensive heart and chronic kidney disease without heart failure, with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease"
+I132,10,"Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease"
+I161,10,Hypertensive emergency
+I21A1,10,Myocardial infarction type 2
+I2510,10,Atherosclerotic heart disease of native coronary artery without angina pectoris
+I25110,10,Atherosclerotic heart disease of native coronary artery with unstable angina pectoris
+I25119,10,Atherosclerotic heart disease of native coronary artery with unspecified angina pectoris
+I252,10,Old myocardial infarction
+I255,10,Ischemic cardiomyopathy
+I25810,10,Atherosclerosis of coronary artery bypass graft(s) without angina pectoris
+I2582,10,Chronic total occlusion of coronary artery
+I2720,10,"Pulmonary hypertension, unspecified"
+I2721,10,Secondary pulmonary arterial hypertension
+I2722,10,Pulmonary hypertension due to left heart disease
+I2723,10,Pulmonary hypertension due to lung diseases and hypoxia
+I340,10,Nonrheumatic mitral (valve) insufficiency
+I342,10,Nonrheumatic mitral (valve) stenosis
+I350,10,Nonrheumatic aortic (valve) stenosis
+I351,10,Nonrheumatic aortic (valve) insufficiency
+I420,10,Dilated cardiomyopathy
+I425,10,Other restrictive cardiomyopathy
+I428,10,Other cardiomyopathies
+I429,10,"Cardiomyopathy, unspecified"
+I43,10,Cardiomyopathy in diseases classified elsewhere
+I4510,10,Unspecified right bundle-branch block
+I4581,10,Long QT syndrome
+I468,10,Cardiac arrest due to other underlying condition
+I469,10,"Cardiac arrest, cause unspecified"
+I471,10,Supraventricular tachycardia
+I472,10,Ventricular tachycardia
+I480,10,Paroxysmal atrial fibrillation
+I482,10,Chronic atrial fibrillation
+I483,10,Typical atrial flutter
+I484,10,Atypical atrial flutter
+I4891,10,Unspecified atrial fibrillation
+I4892,10,Unspecified atrial flutter
+I4901,10,Ventricular fibrillation
+I495,10,Sick sinus syndrome
+I5020,10,Unspecified systolic (congestive) heart failure
+I5022,10,Chronic systolic (congestive) heart failure
+I5023,10,Acute on chronic systolic (congestive) heart failure
+I5032,10,Chronic diastolic (congestive) heart failure
+I5033,10,Acute on chronic diastolic (congestive) heart failure
+I5043,10,Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure
+I5084,10,End stage heart failure
+I509,10,"Heart failure, unspecified"
+I517,10,Cardiomegaly
+I6523,10,Occlusion and stenosis of bilateral carotid arteries
+I6529,10,Occlusion and stenosis of unspecified carotid artery
+I672,10,Cerebral atherosclerosis
+I69192,10,Facial weakness following nontraumatic intracerebral hemorrhage
+I69198,10,Other sequelae of nontraumatic intracerebral hemorrhage
+I69351,10,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side
+I69354,10,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+I69954,10,Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting left non-dominant side
+I701,10,Atherosclerosis of renal artery
+I70235,10,Atherosclerosis of native arteries of right leg with ulceration of other part of foot
+I70238,10,Atherosclerosis of native arteries of right leg with ulceration of other part of lower leg
+I70239,10,Atherosclerosis of native arteries of right leg with ulceration of unspecified site
+I70261,10,"Atherosclerosis of native arteries of extremities with gangrene, right leg"
+I70262,10,"Atherosclerosis of native arteries of extremities with gangrene, left leg"
+I70263,10,"Atherosclerosis of native arteries of extremities with gangrene, bilateral legs"
+I70268,10,"Atherosclerosis of native arteries of extremities with gangrene, other extremity"
+I7100,10,Dissection of unspecified site of aorta
+I739,10,"Peripheral vascular disease, unspecified"
+I7409,10,Other arterial embolism and thrombosis of abdominal aorta
+I771,10,Stricture of artery
+I809,10,Phlebitis and thrombophlebitis of unspecified site
+I82621,10,Acute embolism and thrombosis of deep veins of right upper extremity
+I82622,10,Acute embolism and thrombosis of deep veins of left upper extremity
+I82A12,10,Acute embolism and thrombosis of left axillary vein
+I82B13,10,"Acute embolism and thrombosis of subclavian vein, bilateral"
+I82C13,10,"Acute embolism and thrombosis of internal jugular vein, bilateral"
+I951,10,Orthostatic hypotension
+I9589,10,Other hypotension
+I959,10,"Hypotension, unspecified"
+I96,10,"Gangrene, not elsewhere classified"
+J069,10,"Acute upper respiratory infection, unspecified"
+J189,10,"Pneumonia, unspecified organism"
+J439,10,"Emphysema, unspecified"
+J440,10,Chronic obstructive pulmonary disease with (acute) lower respiratory infection
+J441,10,Chronic obstructive pulmonary disease with (acute) exacerbation
+J449,10,"Chronic obstructive pulmonary disease, unspecified"
+J4541,10,Moderate persistent asthma with (acute) exacerbation
+J45909,10,"Unspecified asthma, uncomplicated"
+J690,10,Pneumonitis due to inhalation of food and vomit
+J90,10,"Pleural effusion, not elsewhere classified"
+J942,10,Hemothorax
+J9601,10,Acute respiratory failure with hypoxia
+J9621,10,Acute and chronic respiratory failure with hypoxia
+J984,10,Other disorders of lung
+K027,10,Dental root caries
+K209,10,"Esophagitis, unspecified"
+K219,10,Gastro-esophageal reflux disease without esophagitis
+K254,10,Chronic or unspecified gastric ulcer with hemorrhage
+K259,10,"Gastric ulcer, unspecified as acute or chronic, without hemorrhage or perforation"
+K2970,10,"Gastritis, unspecified, without bleeding"
+K31819,10,Angiodysplasia of stomach and duodenum without bleeding
+K3184,10,Gastroparesis
+K3189,10,Other diseases of stomach and duodenum
+K521,10,Toxic gastroenteritis and colitis
+K551,10,Chronic vascular disorders of intestine
+K5732,10,Diverticulitis of large intestine without perforation or abscess without bleeding
+K5900,10,"Constipation, unspecified"
+K5903,10,Drug induced constipation
+K5909,10,Other constipation
+K7030,10,Alcoholic cirrhosis of liver without ascites
+K7200,10,Acute and subacute hepatic failure without coma
+K7210,10,Chronic hepatic failure without coma
+K7290,10,"Hepatic failure, unspecified without coma"
+K7401,10,"Hepatic fibrosis, early fibrosis"
+K7460,10,Unspecified cirrhosis of liver
+K7469,10,Other cirrhosis of liver
+K7581,10,Nonalcoholic steatohepatitis (NASH)
+K760,10,"Fatty (change of) liver, not elsewhere classified"
+K761,10,Chronic passive congestion of liver
+K769,10,"Liver disease, unspecified"
+K831,10,Obstruction of bile duct
+K869,10,"Disease of pancreas, unspecified"
+L02612,10,Cutaneous abscess of left foot
+L03032,10,Cellulitis of left toe
+L03113,10,Cellulitis of right upper limb
+L03115,10,Cellulitis of right lower limb
+L03116,10,Cellulitis of left lower limb
+L089,10,"Local infection of the skin and subcutaneous tissue, unspecified"
+L89150,10,"Pressure ulcer of sacral region, unstageable"
+L89610,10,"Pressure ulcer of right heel, unstageable"
+L942,10,Calcinosis cutis
+L97419,10,Non-pressure chronic ulcer of right heel and midfoot with unspecified severity
+L97424,10,Non-pressure chronic ulcer of left heel and midfoot with necrosis of bone
+L97429,10,Non-pressure chronic ulcer of left heel and midfoot with unspecified severity
+L97519,10,Non-pressure chronic ulcer of other part of right foot with unspecified severity
+L97521,10,Non-pressure chronic ulcer of other part of left foot limited to breakdown of skin
+L97526,10,Non-pressure chronic ulcer of other part of left foot with bone involvement without evidence of necrosis
+L97529,10,Non-pressure chronic ulcer of other part of left foot with unspecified severity
+L97819,10,Non-pressure chronic ulcer of other part of right lower leg with unspecified severity
+L97921,10,Non-pressure chronic ulcer of unspecified part of left lower leg limited to breakdown of skin
+L98499,10,Non-pressure chronic ulcer of skin of other sites with unspecified severity
+M069,10,"Rheumatoid arthritis, unspecified"
+M109,10,"Gout, unspecified"
+M160,10,Bilateral primary osteoarthritis of hip
+M1711,10,"Unilateral primary osteoarthritis, right knee"
+M19012,10,"Primary osteoarthritis, left shoulder"
+M25511,10,Pain in right shoulder
+M25551,10,Pain in right hip
+M25562,10,Pain in left knee
+M25579,10,Pain in unspecified ankle and joints of unspecified foot
+M47812,10,"Spondylosis without myelopathy or radiculopathy, cervical region"
+M542,10,Cervicalgia
+M5489,10,Other dorsalgia
+M549,10,"Dorsalgia, unspecified"
+M6281,10,Muscle weakness (generalized)
+M6282,10,Rhabdomyolysis
+M79606,10,"Pain in leg, unspecified"
+M79641,10,Pain in right hand
+M7989,10,Other specified soft tissue disorders
+M86161,10,"Other acute osteomyelitis, right tibia and fibula"
+M86172,10,"Other acute osteomyelitis, left ankle and foot"
+M86672,10,"Other chronic osteomyelitis, left ankle and foot"
+M868X7,10,"Other osteomyelitis, ankle and foot"
+M869,10,"Osteomyelitis, unspecified"
+M89772,10,"Major osseous defect, left ankle and foot"
+N028,10,Recurrent and persistent hematuria with other morphologic changes
+N170,10,Acute kidney failure with tubular necrosis
+N179,10,"Acute kidney failure, unspecified"
+N182,10,"Chronic kidney disease, stage 2 (mild)"
+N183,10,"Chronic kidney disease, stage 3 (moderate)"
+N1830,10,"Chronic kidney disease, stage 3 unspecified"
+N184,10,"Chronic kidney disease, stage 4 (severe)"
+N185,10,"Chronic kidney disease, stage 5"
+N186,10,End stage renal disease
+N189,10,"Chronic kidney disease, unspecified"
+N3090,10,"Cystitis, unspecified without hematuria"
+N3281,10,Overactive bladder
+N390,10,"Urinary tract infection, site not specified"
+N400,10,Benign prostatic hyperplasia without lower urinary tract symptoms
+N419,10,"Inflammatory disease of prostate, unspecified"
+N433,10,"Hydrocele, unspecified"
+N5089,10,Other specified disorders of the male genital organs
+Q211,10,Atrial septal defect
+R001,10,"Bradycardia, unspecified"
+R030,10,"Elevated blood-pressure reading, without diagnosis of hypertension"
+R0489,10,Hemorrhage from other sites in respiratory passages
+R0789,10,Other chest pain
+R079,10,"Chest pain, unspecified"
+R0902,10,Hypoxemia
+R1013,10,Epigastric pain
+R10819,10,"Abdominal tenderness, unspecified site"
+R110,10,Nausea
+R112,10,"Nausea with vomiting, unspecified"
+R1310,10,"Dysphagia, unspecified"
+R188,10,Other ascites
+R197,10,"Diarrhea, unspecified"
+R251,10,"Tremor, unspecified"
+R262,10,"Difficulty in walking, not elsewhere classified"
+R319,10,"Hematuria, unspecified"
+R32,10,Unspecified urinary incontinence
+R338,10,Other retention of urine
+R339,10,"Retention of urine, unspecified"
+R419,10,Unspecified symptoms and signs involving cognitive functions and awareness
+R42,10,Dizziness and giddiness
+R531,10,Weakness
+R5383,10,Other fatigue
+R55,10,Syncope and collapse
+R570,10,Cardiogenic shock
+R600,10,Localized edema
+R627,10,Adult failure to thrive
+R64,10,Cachexia
+R740,10,Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase [LDH]
+R7401,10,Elevation of levels of liver transaminase levels
+R7611,10,Nonspecific reaction to tuberculin skin test without active tuberculosis
+R778,10,Other specified abnormalities of plasma proteins
+R7881,10,Bacteremia
+R791,10,Abnormal coagulation profile
+R7989,10,Other specified abnormal findings of blood chemistry
+R809,10,"Proteinuria, unspecified"
+R8271,10,Bacteriuria
+R911,10,Solitary pulmonary nodule
+R942,10,Abnormal results of pulmonary function studies
+R9431,10,Abnormal electrocardiogram [ECG] [EKG]
+R944,10,Abnormal results of kidney function studies
+S5012XA,10,"Contusion of left forearm, initial encounter"
+S80922A,10,"Unspecified superficial injury of left lower leg, initial encounter"
+S83241A,10,"Other tear of medial meniscus, current injury, right knee, initial encounter"
+S83281A,10,"Other tear of lateral meniscus, current injury, right knee, initial encounter"
+S83411A,10,"Sprain of medial collateral ligament of right knee, initial encounter"
+S83511A,10,"Sprain of anterior cruciate ligament of right knee, initial encounter"
+S91201A,10,"Unspecified open wound of right great toe with damage to nail, initial encounter"
+T3695XA,10,"Adverse effect of unspecified systemic antibiotic, initial encounter"
+T383X5A,10,"Adverse effect of insulin and oral hypoglycemic [antidiabetic] drugs, initial encounter"
+T402X5A,10,"Adverse effect of other opioids, initial encounter"
+T426X5A,10,"Adverse effect of other antiepileptic and sedative-hypnotic drugs, initial encounter"
+T451X5A,10,"Adverse effect of antineoplastic and immunosuppressive drugs, initial encounter"
+T45515A,10,"Adverse effect of anticoagulants, initial encounter"
+T462X5A,10,"Adverse effect of other antidysrhythmic drugs, initial encounter"
+T501X6A,10,"Underdosing of loop [high-ceiling] diuretics, initial encounter"
+T50906A,10,"Underdosing of unspecified drugs, medicaments and biological substances, initial encounter"
+T801XXA,10,"Vascular complications following infusion, transfusion and therapeutic injection, initial encounter"
+T80211A,10,"Bloodstream infection due to central venous catheter, initial encounter"
+T8149XA,10,"Infection following a procedure, other surgical site, initial encounter"
+T8189XA,10,"Other complications of procedures, not elsewhere classified, initial encounter"
+T82818A,10,"Embolism due to vascular prosthetic devices, implants and grafts, initial encounter"
+T82838A,10,"Hemorrhage due to vascular prosthetic devices, implants and grafts, initial encounter"
+T82858A,10,"Stenosis of other vascular prosthetic devices, implants and grafts, initial encounter"
+T8351XA,10,"Infection and inflammatory reaction due to indwelling urinary catheter, initial encounter"
+T8612,10,Kidney transplant failure
+T8643,10,Liver transplant infection
+T8789,10,Other complications of amputation stump
+V072,9,Need for prophylactic immunotherapy
+V1046,9,Personal history of malignant neoplasm of prostate
+V1051,9,Personal history of malignant neoplasm of bladder
+V1083,9,Personal history of other malignant neoplasm of skin
+V1201,9,Personal history of tuberculosis
+V1204,9,Personal history of Methicillin resistant Staphylococcus aureus
+V1251,9,Personal history of venous thrombosis and embolism
+V1254,9,"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits"
+V1255,9,Personal history of pulmonary embolism
+V1261,9,Personal history of pneumonia (recurrent)
+V1272,9,Personal history of colonic polyps
+V1552,9,Personal history of traumatic brain injury
+V1581,9,"Personal history of noncompliance with medical treatment, presenting hazards to health"
+V1582,9,Personal history of tobacco use
+V161,9,"Family history of malignant neoplasm of trachea, bronchus, and lung"
+V173,9,Family history of ischemic heart disease
+V1749,9,Family history of other cardiovascular diseases
+V180,9,Family history of diabetes mellitus
+V420,9,Kidney replaced by transplant
+V422,9,Heart valve replaced by transplant
+V427,9,Liver replaced by transplant
+V433,9,Heart valve replaced by other means
+V4364,9,Hip joint replacement
+V4365,9,Knee joint replacement
+V441,9,Gastrostomy status
+V4501,9,Cardiac pacemaker in situ
+V4502,9,Automatic implantable cardiac defibrillator in situ
+V451,9,Renal dialysis status
+V4511,9,Renal dialysis status
+V4573,9,Acquired absence of kidney
+V4574,9,"Acquired absence of organ, other parts of urinary tract"
+V4579,9,Other acquired absence of organ
+V4581,9,Aortocoronary bypass status
+V4582,9,Percutaneous transluminal coronary angioplasty status
+V4589,9,Other postprocedural status
+V463,9,Wheelchair dependence
+V4962,9,Other finger(s) amputation status
+V4971,9,Great toe amputation status
+V4975,9,Below knee amputation status
+V4986,9,Do not resuscitate status
+V5861,9,Long-term (current) use of anticoagulants
+V5863,9,Long-term (current) use of antiplatelet/antithrombotic
+V5865,9,Long-term (current) use of steroids
+V5866,9,Long-term (current) use of aspirin
+V5867,9,Long-term (current) use of insulin
+V600,9,Lack of housing
+V667,9,Encounter for palliative care
+V850,9,"Body Mass Index less than 19, adult"
+V8532,9,"Body Mass Index 32.0-32.9, adult"
+V8541,9,"Body Mass Index 40.0-44.9, adult"
+W19XXXA,10,"Unspecified fall, initial encounter"
+X58XXXA,10,"Exposure to other specified factors, initial encounter"
+Y830,10,"Surgical operation with transplant of whole organ as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure"
+Y831,10,"Surgical operation with implant of artificial internal device as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure"
+Y835,10,"Amputation of limb(s) as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure"
+Y838,10,"Other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure"
+Y846,10,"Urinary catheterization as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure"
+Y848,10,"Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure"
+Y92009,10,Unspecified place in unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92039,10,Unspecified place in apartment as the place of occurrence of the external cause
+Y92129,10,Unspecified place in nursing home as the place of occurrence of the external cause
+Y92239,10,Unspecified place in hospital as the place of occurrence of the external cause
+Y929,10,Unspecified place or not applicable
+Z006,10,Encounter for examination for normal comparison and control in clinical research program
+Z20822,10,Contact with and (suspected) exposure to COVID-19
+Z20828,10,Contact with and (suspected) exposure to other viral communicable diseases
+Z21,10,Asymptomatic human immunodeficiency virus [HIV] infection status
+Z23,10,Encounter for immunization
+Z45018,10,Encounter for adjustment and management of other part of cardiac pacemaker
+Z4502,10,Encounter for adjustment and management of automatic implantable cardiac defibrillator
+Z515,10,Encounter for palliative care
+Z531,10,Procedure and treatment not carried out because of patient's decision for reasons of belief and group pressure
+Z66,10,Do not resuscitate
+Z681,10,"Body mass index [BMI] 19.9 or less, adult"
+Z6822,10,"Body mass index [BMI] 22.0-22.9, adult"
+Z6827,10,"Body mass index [BMI] 27.0-27.9, adult"
+Z6830,10,"Body mass index [BMI] 30.0-30.9, adult"
+Z6831,10,"Body mass index [BMI] 31.0-31.9, adult"
+Z6833,10,"Body mass index [BMI] 33.0-33.9, adult"
+Z6834,10,"Body mass index [BMI] 34.0-34.9, adult"
+Z6835,10,"Body mass index [BMI] 35.0-35.9, adult"
+Z6837,10,"Body mass index [BMI] 37.0-37.9, adult"
+Z6844,10,"Body mass index [BMI] 60.0-69.9, adult"
+Z720,10,Tobacco use
+Z7289,10,Other problems related to lifestyle
+Z7901,10,Long term (current) use of anticoagulants
+Z7902,10,Long term (current) use of antithrombotics/antiplatelets
+Z794,10,Long term (current) use of insulin
+Z7982,10,Long term (current) use of aspirin
+Z7984,10,Long term (current) use of oral hypoglycemic drugs
+Z79899,10,Other long term (current) drug therapy
+Z8249,10,Family history of ischemic heart disease and other diseases of the circulatory system
+Z8521,10,Personal history of malignant neoplasm of larynx
+Z8546,10,Personal history of malignant neoplasm of prostate
+Z85528,10,Personal history of other malignant neoplasm of kidney
+Z856,10,Personal history of leukemia
+Z85820,10,Personal history of malignant melanoma of skin
+Z85828,10,Personal history of other malignant neoplasm of skin
+Z85850,10,Personal history of malignant neoplasm of thyroid
+Z86010,10,Personal history of colonic polyps
+Z8616,10,Personal history of COVID-19
+Z8619,10,Personal history of other infectious and parasitic diseases
+Z86711,10,Personal history of pulmonary embolism
+Z86718,10,Personal history of other venous thrombosis and embolism
+Z8673,10,"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits"
+Z8674,10,Personal history of sudden cardiac arrest
+Z8711,10,Personal history of peptic ulcer disease
+Z87442,10,Personal history of urinary calculi
+Z87891,10,Personal history of nicotine dependence
+Z883,10,Allergy status to other anti-infective agents
+Z889,10,"Allergy status to unspecified drugs, medicaments and biological substances"
+Z89022,10,Acquired absence of left finger(s)
+Z89411,10,Acquired absence of right great toe
+Z89412,10,Acquired absence of left great toe
+Z89421,10,Acquired absence of other right toe(s)
+Z89422,10,Acquired absence of other left toe(s)
+Z89512,10,Acquired absence of left leg below knee
+Z905,10,Acquired absence of kidney
+Z9081,10,Acquired absence of spleen
+Z9111,10,Patient's noncompliance with dietary regimen
+Z91128,10,Patient's intentional underdosing of medication regimen for other reason
+Z91130,10,Patient's unintentional underdosing of medication regimen due to age-related debility
+Z9114,10,Patient's other noncompliance with medication regimen
+Z9181,10,History of falling
+Z923,10,Personal history of irradiation
+Z940,10,Kidney transplant status
+Z944,10,Liver transplant status
+Z950,10,Presence of cardiac pacemaker
+Z951,10,Presence of aortocoronary bypass graft
+Z952,10,Presence of prosthetic heart valve
+Z955,10,Presence of coronary angioplasty implant and graft
+Z95810,10,Presence of automatic (implantable) cardiac defibrillator
+Z95811,10,Presence of heart assist device
+Z95820,10,Peripheral vascular angioplasty status with implants and grafts
+Z9641,10,Presence of insulin pump (external) (internal)
+Z96642,10,Presence of left artificial hip joint
+Z96643,10,"Presence of artificial hip joint, bilateral"
+Z96651,10,Presence of right artificial knee joint
+Z96653,10,"Presence of artificial knee joint, bilateral"
+Z96659,10,Presence of unspecified artificial knee joint
+Z9862,10,Peripheral vascular angioplasty status
+Z98818,10,Other dental procedure status
+Z992,10,Dependence on renal dialysis
+Z993,10,Dependence on wheelchair
+Z9981,10,Dependence on supplemental oxygen

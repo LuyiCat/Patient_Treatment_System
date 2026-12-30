@@ -11,7 +11,6 @@ __pycache__/
 /node_modules/
 /output/playwright/
 /.playwright-cli/
-/小数据集/*.csv
 /患者诊疗轨迹系统_两病种小数据集.zip
 /mimic-iv-note-2.2.zip
 /.hospital/

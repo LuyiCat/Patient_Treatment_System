@@ -1,0 +1,3 @@
+disease_group,patients,target_admissions,discharge_notes,radiology_notes
+HF,20,75,67,182
+T2DM,20,74,67,176
