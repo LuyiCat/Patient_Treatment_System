@@ -1,5 +1,8 @@
 {
   "private": true,
+  "scripts": {
+    "dev": "node hospital/preview-server.mjs"
+  },
   "dependencies": {
     "lucide": "^0.577.0"
   },

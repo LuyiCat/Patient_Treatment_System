@@ -1,5 +1,6 @@
 """Local lifecycle controls for this project's three web workers."""
 import fcntl
+import signal
 import socket
 import subprocess
 import sys
@@ -55,6 +56,9 @@ def background():
 
 
 def supervise(workers):
+    def terminate(*_):
+        raise KeyboardInterrupt
+    signal.signal(signal.SIGTERM, terminate)
     with (STATE / "web.lock").open("a") as lock, closing(socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)) as sock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         CONTROL.unlink(missing_ok=True)

@@ -1,4 +1,5 @@
 import hashlib
+import os
 import secrets
 import uvicorn
 from uuid import UUID
@@ -35,12 +36,15 @@ def create_app(site):
     cookie = f"hospital_{site}"
     prefix = "/" + site
     host = f"127.0.0.1:{PORTS[site]}"
+    public = [h.strip() for h in os.getenv("HOSPITAL_PUBLIC_HOST", "").split(",") if h.strip()]
+    hosts = {host} | {f"{h}:{PORTS[site]}" for h in public} | set(public)
+    origins = {"http://" + h for h in hosts} | {"https://" + h for h in public}
 
     @app.middleware("http")
     async def local(request, call_next):
-        if request.headers.get("host") != host:
+        if request.headers.get("host") not in hosts:
             return Response(status_code=400)
-        if request.method != "GET" and (request.headers.get("origin") != "http://" + host
+        if request.method != "GET" and (request.headers.get("origin") not in origins
                                          or request.headers.get("x-hospital") != site):
             return Response(status_code=403)
         res = await call_next(request)
@@ -61,9 +65,13 @@ def create_app(site):
     def page():
         return FileResponse(STATIC / "index.html")
 
-    @app.get("/icons.js")
+    @app.get("/icons.svg")
     def icons():
-        return FileResponse(ROOT / "node_modules/lucide/dist/umd/lucide.min.js")
+        return FileResponse(STATIC / "icons.svg", media_type="image/svg+xml")
+
+    @app.get("/campus.webp")
+    def campus():
+        return FileResponse(STATIC / "campus.webp", media_type="image/webp")
 
     @app.get("/app.js")
     def script():
@@ -129,6 +137,9 @@ def create_app(site):
     return app
 
 
-def serve(site):
-    uvicorn.run(create_app(site), host="127.0.0.1", port=PORTS[site], access_log=False,
+BIND = [h.strip() for h in os.getenv("HOSPITAL_BIND", "127.0.0.1").split(",") if h.strip()]
+
+
+def serve(site, host="127.0.0.1"):
+    uvicorn.run(create_app(site), host=host, port=PORTS[site], access_log=False,
                 proxy_headers=False)

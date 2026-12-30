@@ -46,11 +46,11 @@ def main():
         with transaction("owner") as cur:
             shifts(cur)
     else:
-        from .web import serve
+        from .web import BIND, serve
         start()
         with transaction() as cur:
             cur.execute("SELECT 'api.request(text,text,text,uuid,text)'::regprocedure")
-        processes = [multiprocessing.Process(target=serve,args=(site,)) for site in PORTS]
+        processes = [multiprocessing.Process(target=serve,args=(site,host)) for site in PORTS for host in BIND]
         supervise(processes)
 
 
